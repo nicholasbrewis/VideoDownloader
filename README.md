@@ -1,5 +1,5 @@
 # Video Downloader
-##(With a console for debugging purposes) .EXE
+## (With a console for debugging purposes) .EXE
 
 A video down-loader for YouTube that runs in the console. Built with Python Tkinter running yt-dlp.
 
